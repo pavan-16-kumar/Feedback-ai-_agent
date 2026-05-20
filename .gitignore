@@ -1,0 +1,44 @@
+# Environments
+.env
+.env.local
+.env.*.local
+*.env
+*.env.*
+.env.production
+.env.development
+
+# Python virtual environments & cache
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# Databases & logs
+*.db
+*.sqlite3
+*.log
+err_log.txt
+err_log2.txt
+
+# Node / JS / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# OS / Editor files
+.DS_Store
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
